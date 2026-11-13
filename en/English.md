@@ -31,7 +31,7 @@ and visualizers are plugins – you can build your own without recompiling the p
 
 | Topic | Page |
 |---|---|
-| Install ready-made plugins | [Installing plugins](Installing-Plugins) · [Plugin packages (ZIP)](Plugin-Packages) |
+| Install ready-made plugins | [Installing plugins](Installing-Plugins) · [Plugin packages (.amberplugin)](Plugin-Packages) |
 | Write your own plugins | [Creating plugins](Creating-Plugins) · [Sound plugin](Creating-a-Sound-Plugin) · [Visualizer](Creating-a-Visualizer) · [Source plugin](Creating-a-Source-Plugin) |
 | HTTP API for your own programs | [Remote control and API](Remote-Control-and-API) |
 | Buttons on a Stream Deck or tablet | [Stream Deck and TouchDeck](Stream-Deck-and-TouchDeck) |
