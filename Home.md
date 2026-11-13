@@ -31,7 +31,7 @@ neu zu übersetzen.
 
 | Thema | Seite |
 |---|---|
-| Fertige Plugins einspielen | [Plugins installieren](Plugins-installieren) |
+| Fertige Plugins einspielen | [Plugins installieren](Plugins-installieren) · [Plugin-Pakete (ZIP)](Plugin-Pakete) |
 | Eigene Plugins schreiben | [Plugins erstellen](Plugins-erstellen) · [Klang-Plugin](Klang-Plugin-erstellen) · [Visualisierung](Visualisierung-erstellen) · [Quellen-Plugin](Quellen-Plugin-erstellen) |
 | HTTP-API für eigene Programme | [Fernsteuerung und API](Fernsteuerung-und-API) |
 | Tasten am Stream Deck oder Tablet | [Stream Deck und TouchDeck](Stream-Deck-und-TouchDeck) |

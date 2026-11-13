@@ -16,6 +16,7 @@
 
 **Plugins**
 - [Installing plugins](Installing-Plugins)
+- [Plugin packages (ZIP)](Plugin-Packages)
 - [Creating plugins](Creating-Plugins)
   - [Sound plugin](Creating-a-Sound-Plugin)
   - [Visualizer](Creating-a-Visualizer)

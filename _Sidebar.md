@@ -16,6 +16,7 @@
 
 **Plugins**
 - [Plugins installieren](Plugins-installieren)
+- [Plugin-Pakete (ZIP)](Plugin-Pakete)
 - [Plugins erstellen](Plugins-erstellen)
   - [Klang-Plugin](Klang-Plugin-erstellen)
   - [Visualisierung](Visualisierung-erstellen)
