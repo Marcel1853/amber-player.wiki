@@ -71,6 +71,9 @@ An jedem Effekt steht ein kleines Schild: **Auch in anderen Apps**, **Andere App
   Dort **Ausschalten** – wieder an geht nur in der App. Wegwischen lässt sie sich nur, solange
   keine Musik läuft.
 - Die Effekte laufen weiter, auch wenn du Amber Player aus der App-Übersicht wischst.
+- Wird eine App nicht erkannt oder die falsche angezeigt: **Apps neu suchen** (in den
+  Einstellungen oder in der Benachrichtigung). Meldet sich eine App gar nicht, sie einmal ganz
+  schließen und neu starten.
 - **Erkannte Musik-Apps** (Standard) funktioniert mit Apps, die einen Equalizer anbieten.
   **Gesamten Ton (global)** wirkt auf alles, geht aber nicht auf jedem Handy.
 - **Nur eine Equalizer-App gleichzeitig:** Läuft daneben eine andere Equalizer-App,

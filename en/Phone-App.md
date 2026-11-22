@@ -69,6 +69,9 @@ partly** or **Only in Amber**.
   off** there – turning them back on only works in the app. It can only be swiped away while no
   music is playing.
 - The effects keep running even if you swipe Amber Player out of the recent apps.
+- If an app isn't detected or the wrong one is shown: **Search apps again** (in the settings or
+  in the notification). If an app doesn't show up at all, close it completely once and start it
+  again.
 - **Detected music apps** (default) works with apps that offer an equalizer. **All sound
   (global)** affects everything but doesn't work on every phone.
 - **Only one equalizer app at a time:** if another equalizer app runs alongside, they overwrite
